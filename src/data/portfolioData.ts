@@ -221,7 +221,7 @@ export const experience: Role[] = [
 export const contact: ContactContent = {
   heading: "Let's connect",
   body: "I'm currently open to new opportunities and collaborations. Whether you have a question, or just want to say hi, feel free to reach out!",
-  cvHref: "/CV_KaylaKautai_061026.pdf",
+  cvHref: "/CV_KaylaKautai_041126.pdf",
   cvLabel: "Download CV",
   social: socialLinks,
 };
