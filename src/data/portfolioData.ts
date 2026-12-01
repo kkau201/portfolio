@@ -48,7 +48,7 @@ export const hero: HeroContent = {
   role: "Software Engineer",
   paragraphs: [
     "With 3+ years of commercial experience building native Android apps with Jetpack Compose and MVVM architecture for media streaming, healthcare, government and utility clients, reaching 2M+ downloads.",
-    "Currently on sabbatical and enthusiastic to find my next Android role. Available to start immediately, and open to relocating.",
+    "Currently on sabbatical and enthusiastic to find my next role. Available to start immediately, and open to relocating.",
   ],
   avatar: {
     src: "/img/avatar.svg",
@@ -117,7 +117,7 @@ export const featuredProjects: FeaturedProject[] = [
     imgAlt: "inkle preview - a Jetpack Compose library shelf with the book in progress pulled forward",
     year: "2024",
     status: "wip",
-    desc: "A reading companion built around a tactile shelf of spines. Search is powered by Google Books, a session journal tracks progress one sitting at a time, and every finished book stamps a loyalty card toward your yearly goal.",
+    desc: "A reading companion built around a shelf of spines. Search is powered by Google Books, a session journal tracks progress one sitting at a time, and every finished book stamps a loyalty card toward your yearly goal.",
     tags: ["Kotlin", "Jetpack Compose", "Hilt", "Firebase"],
     href: "/projects/reading-app",
   },

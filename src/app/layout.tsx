@@ -57,6 +57,9 @@ export const metadata: Metadata = {
   icons: {
     icon: "/img/avatar.svg",
   },
+  verification: {
+    google: "CIEI42XefqavqcdZMCXU6DkbIZKCDeotuLTQ3CfmAqk",
+  },
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
