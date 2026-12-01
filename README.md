@@ -2,7 +2,7 @@
 
 Personal site for Kayla Kautai, a software engineer specialising in Android. The landing page covers about, featured work, experience, and contact; `/projects` lists the full archive.
 
-Live: [kkau201.github.io/portfolio](https://kkau201.github.io/portfolio)
+Live: [kaylakautai.com](https://kaylakautai.com)
 
 Copy lives in `src/data/portfolioData.ts`. Update that file to change text, projects, awards, experience, and social links without editing components.
 
@@ -13,7 +13,7 @@ npm install
 npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000). Production builds use the GitHub Pages `basePath` `/portfolio`.
+Open [http://localhost:3000](http://localhost:3000).
 
 ## Scripts
 

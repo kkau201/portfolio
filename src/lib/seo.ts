@@ -1,4 +1,4 @@
-export const SITE_URL = "https://kkau201.github.io/portfolio";
+export const SITE_URL = "https://kaylakautai.com";
 
 export const seo = {
   title: "Kayla Kautai | Android Developer & Software Engineer",
