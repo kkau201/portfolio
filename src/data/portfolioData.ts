@@ -119,7 +119,7 @@ export const featuredProjects: FeaturedProject[] = [
     status: "wip",
     desc: "A reading companion built around a shelf of spines. Search is powered by Google Books, a session journal tracks progress one sitting at a time, and every finished book stamps a loyalty card toward your yearly goal.",
     tags: ["Kotlin", "Jetpack Compose", "Hilt", "Firebase"],
-    href: "/projects/reading-app",
+    href: "/projects/inkle",
   },
   {
     kicker: "Native Android",
@@ -165,7 +165,7 @@ export const archiveProjects: ArchiveProject[] = [
     status: "wip",
     desc: "A Jetpack Compose reading app. Search Google Books, keep a shelf of spines, log sittings against the book you are reading, and fill a yearly stamp card. Email and Google sign-in, offline sync, and account deletion are in.",
     tags: ["Kotlin", "Jetpack Compose", "Hilt", "Firebase", "Retrofit"],
-    href: "/projects/reading-app",
+    href: "/projects/inkle",
   },
   {
     kicker: "Web application",

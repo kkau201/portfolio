@@ -112,6 +112,6 @@ export const puioioCaseStudy = {
   ],
   next: {
     label: "NEXT PROJECT: inkle",
-    href: "/projects/reading-app",
+    href: "/projects/inkle",
   },
 };

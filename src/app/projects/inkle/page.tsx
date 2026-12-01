@@ -12,17 +12,17 @@ export const metadata: Metadata = {
   title: "inkle | Kayla Kautai",
   description: study.overview,
   alternates: {
-    canonical: "/projects/reading-app",
+    canonical: "/projects/inkle",
   },
   openGraph: {
     title: "inkle | Kayla Kautai",
     description: study.overview,
-    url: "/projects/reading-app",
+    url: "/projects/inkle",
     type: "article",
   },
 };
 
-export default function ReadingAppCaseStudyPage() {
+export default function InkleCaseStudyPage() {
   return (
     <CaseStudyLayout next={study.next}>
       <CaseStudyHero
