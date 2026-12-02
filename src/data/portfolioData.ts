@@ -38,7 +38,7 @@ export const socialLinks: SocialLink[] = [
   },
   {
     label: "EMAIL",
-    href: "mailto:kaylak106@gmail.com",
+    href: "mailto:hello@kaylakautai.com",
   },
 ];
 
