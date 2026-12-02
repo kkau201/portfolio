@@ -19,18 +19,18 @@ export function FeaturedProjectCard({ project, href, priority = false }: Feature
   }`;
 
   const inner = (
-    <div className="grid gap-6 rounded-[23px] p-5 sm:p-6 md:grid-cols-2 md:items-stretch md:gap-8 md:p-7">
+    <div className="grid gap-4 rounded-[23px] p-4 sm:p-5 md:grid-cols-2 md:items-stretch md:gap-6 md:p-5">
       <ProjectCardMedia
         src={project.img}
         alt={project.imgAlt}
         imgFit={project.imgFit}
         priority={priority}
         sizes="(min-width: 760px) 50vw, 100vw"
-        className="h-[240px] md:h-full md:min-h-[380px]"
+        className="h-[200px] md:h-full md:min-h-[300px]"
       />
       <div className="flex h-full flex-col items-start md:py-1">
         <ProjectCardMeta kicker={project.kicker} year={project.year} status={project.status} />
-        <h3 className="mt-4 font-display text-[32px] font-normal leading-none text-blueberry md:text-[36px]">
+        <h3 className="mt-3 font-display text-[32px] font-normal leading-none text-blueberry md:text-[36px]">
           {project.title}
         </h3>
         <p className="mt-3 text-[15px] leading-6 text-blueberry">{project.desc}</p>

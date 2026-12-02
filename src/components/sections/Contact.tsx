@@ -8,7 +8,7 @@ export function Contact() {
     <section
       id="contact"
       aria-labelledby="contact-heading"
-      className="page-wrap py-16 md:py-24"
+      className="page-wrap py-12 md:py-16"
     >
       <div className="mx-auto max-w-2xl text-center">
         <h2
@@ -17,11 +17,11 @@ export function Contact() {
         >
           {contact.heading}
         </h2>
-        <p className="mx-auto mt-3 max-w-lg text-[15px] leading-6">{contact.body}</p>
-        <div className="mt-8">
+        <p className="mx-auto mt-2 max-w-lg text-[15px] leading-6">{contact.body}</p>
+        <div className="mt-5">
           <DownloadCvButton />
         </div>
-        <div className="mt-6 flex flex-wrap items-center justify-center gap-6 text-xs font-extrabold tracking-[0.16em] text-blueberry">
+        <div className="mt-4 flex flex-wrap items-center justify-center gap-4 text-xs font-extrabold tracking-[0.16em] text-blueberry">
           {contact.social.map((link) => (
             <RippleLink
               key={link.label}

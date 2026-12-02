@@ -15,7 +15,7 @@ export function ExperienceCard({ role }: { role: Role }) {
         <OutlinedCardPill>{role.dates}</OutlinedCardPill>
         <OutlinedCardTitle>{role.title}</OutlinedCardTitle>
         <OutlinedCardMeta>{role.company}</OutlinedCardMeta>
-        <p className="mt-6 max-w-3xl text-[14px] leading-6 text-oatmeal/95">{role.desc}</p>
+        <p className="mt-4 max-w-3xl text-[14px] leading-6 text-oatmeal/95">{role.desc}</p>
         <div className="mt-4 flex flex-wrap gap-2">
           {role.tags.map((tag) => (
             <Tag key={tag}>{tag}</Tag>

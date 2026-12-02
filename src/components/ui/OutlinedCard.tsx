@@ -8,7 +8,7 @@ interface OutlinedCardProps {
 export function OutlinedCard({ children, className = "" }: OutlinedCardProps) {
   return (
     <div
-      className={`rounded-[22px] border-2 border-oatmeal/80 px-6 py-6 text-left md:px-8 ${className}`}
+      className={`rounded-[22px] border-2 border-oatmeal/80 px-4 py-4 text-left md:px-6 ${className}`}
     >
       {children}
     </div>
@@ -33,7 +33,7 @@ export function OutlinedCardTitle({
   className?: string;
 }) {
   return (
-    <Heading className={`mt-4 font-display font-normal leading-tight ${className}`}>
+    <Heading className={`mt-3 font-display font-normal leading-tight ${className}`}>
       {children}
     </Heading>
   );
