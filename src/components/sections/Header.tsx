@@ -44,7 +44,7 @@ export function Header() {
 
   return (
     <header id="site-header" className="sticky top-0 z-20 bg-oatmeal/95 backdrop-blur-sm">
-      <div className="page-wrap flex items-center justify-between py-6">
+      <div className="page-wrap flex items-center justify-between py-4">
         <Link
           href="/"
           className="focus-ring rounded-sm font-display text-[22px] font-normal text-tangerine"
@@ -53,7 +53,7 @@ export function Header() {
           {siteMeta.shortName}
         </Link>
 
-        <nav aria-label="Primary" className="hidden items-center gap-8 md:flex">
+        <nav aria-label="Primary" className="hidden items-center gap-6 md:flex">
           {navLinks.map((link) => (
             <a
               key={link.label}
@@ -93,7 +93,7 @@ export function Header() {
       <nav
         id={menuId}
         aria-label="Primary"
-        className={`${open ? "flex" : "hidden"} page-wrap flex-col gap-4 pb-6 md:hidden`}
+        className={`${open ? "flex" : "hidden"} page-wrap flex-col gap-4 pb-4 md:hidden`}
       >
         {navLinks.map((link) => (
           <a

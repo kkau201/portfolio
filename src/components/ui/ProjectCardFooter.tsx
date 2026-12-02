@@ -20,9 +20,9 @@ export function ProjectCardFooter({
   if (tags.length === 0 && links.length === 0) return null;
 
   const pushClass =
-    pushBottom === "sm" ? "sm:mt-auto sm:pt-6" : "md:mt-auto md:pt-8";
-  const tagsSpacing = pushBottom === "sm" ? "mt-4" : "mt-6";
-  const linksSpacing = pushBottom === "sm" ? "mt-3" : "mt-5";
+    pushBottom === "sm" ? "sm:mt-auto sm:pt-4" : "md:mt-auto md:pt-5";
+  const tagsSpacing = pushBottom === "sm" ? "mt-3" : "mt-4";
+  const linksSpacing = pushBottom === "sm" ? "mt-2" : "mt-3";
 
   return (
     <>

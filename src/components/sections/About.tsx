@@ -6,7 +6,7 @@ import { Icon } from "@/components/ui/Icon";
 export function About() {
   return (
     <section id="about" aria-labelledby="about-heading" className="bg-tangerine text-oatmeal">
-      <div className="page-wrap grid min-w-0 gap-12 py-16 md:grid-cols-2 md:gap-16 md:py-20">
+      <div className="page-wrap grid min-w-0 gap-8 py-12 md:grid-cols-2 md:gap-12 md:py-16">
         <div className="min-w-0 text-left">
           <h2 id="about-heading" className="section-title text-oatmeal">
             About me
@@ -16,7 +16,7 @@ export function About() {
               <p key={paragraph.slice(0, 32)}>{paragraph}</p>
             ))}
           </div>
-          <h3 className="section-title mt-12 text-oatmeal">Hobbies</h3>
+          <h3 className="section-title mt-8 text-oatmeal">Hobbies</h3>
           <ul className="hobby-row mt-4 grid w-full min-w-0 grid-cols-5 items-center gap-2 sm:gap-3">
             {about.hobbies.map((hobby) => (
                 <HobbyBadge key={hobby.label} hobby={hobby} />

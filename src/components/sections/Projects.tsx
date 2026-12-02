@@ -7,12 +7,12 @@ export function Projects() {
     <section
       id="projects"
       aria-labelledby="projects-heading"
-      className="page-wrap py-16 md:py-20"
+      className="page-wrap py-12 md:py-16"
     >
       <h2 id="projects-heading" className="section-title text-left text-tangerine">
         Projects
       </h2>
-      <div className="mt-8 space-y-8">
+      <div className="mt-5 space-y-6">
         {featuredProjects.map((project) => (
           <FeaturedProjectCard
             key={project.title}
@@ -21,7 +21,7 @@ export function Projects() {
           />
         ))}
       </div>
-      <ul className="mt-8 grid gap-6">
+      <ul className="mt-5 grid gap-4">
         {earlierProjects.map((project) => (
           <EarlierProjectCard key={project.title} project={project} />
         ))}
