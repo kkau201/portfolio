@@ -23,13 +23,13 @@ export function CaseStudyHero({ title, subtitle, overview, facts, cta }: CaseStu
   return (
     <div className="page-wrap pb-8 pt-4 md:pb-10 md:pt-6">
       <Link
-        href="/projects"
+        href="/#projects"
         className="group/arrow focus-ring inline-flex items-center gap-2 rounded-sm text-sm font-medium text-tangerine hover:opacity-80"
       >
         <span className="inline-flex motion-safe:group-hover/arrow:animate-arrow-nudge-left motion-safe:group-focus-visible/arrow:animate-arrow-nudge-left">
           <Icon name="right" className="size-4 rotate-180" />
         </span>
-        RETURN TO ALL PROJECTS
+        Back to projects
       </Link>
 
       <div className="mt-10 grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_360px] lg:gap-14">

@@ -143,7 +143,7 @@ export const pikauCaseStudy = {
     },
   ],
   next: {
-    label: "VIEW ALL PROJECTS",
-    href: "/projects",
+    label: "BACK TO PROJECTS",
+    href: "/#projects",
   },
 };

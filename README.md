@@ -1,6 +1,6 @@
 # Kayla Kautai | Portfolio
 
-Personal site for Kayla Kautai, a software engineer specialising in Android. The landing page covers about, featured work, experience, and contact; `/projects` lists the full archive.
+Personal site for Kayla Kautai, a software engineer specialising in Android. The landing page covers about, projects (featured case studies plus compact earlier work), experience, and contact. Case studies live under `/projects/[slug]`. Legacy `/projects` redirects to the home projects section.
 
 Live: [kaylakautai.com](https://kaylakautai.com)
 

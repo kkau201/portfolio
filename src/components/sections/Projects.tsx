@@ -1,6 +1,5 @@
-import { featuredProjects } from "@/data/portfolioData";
-import { ButtonLink } from "@/components/ui/Button";
-import { Icon } from "@/components/ui/Icon";
+import { earlierProjects, featuredProjects } from "@/data/portfolioData";
+import { EarlierProjectCard } from "@/components/ui/EarlierProjectCard";
 import { FeaturedProjectCard } from "@/components/ui/FeaturedProjectCard";
 
 export function Projects() {
@@ -18,15 +17,15 @@ export function Projects() {
           <FeaturedProjectCard
             key={project.title}
             project={project}
-            href={project.href ?? "/projects"}
+            href={project.href}
           />
         ))}
       </div>
-      <div className="mt-10 flex justify-center">
-        <ButtonLink href="/projects" variant="outline">
-          VIEW ALL PROJECTS <Icon name="right" className="size-3.5" />
-        </ButtonLink>
-      </div>
+      <ul className="mt-8 grid gap-6">
+        {earlierProjects.map((project) => (
+          <EarlierProjectCard key={project.title} project={project} />
+        ))}
+      </ul>
     </section>
   );
 }

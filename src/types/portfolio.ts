@@ -24,35 +24,24 @@ export interface ProjectCta {
 
 export type ProjectStatus = "wip";
 
-export interface FeaturedProject {
+/** Shared shape for featured and compact project cards. */
+export interface ProjectCardContent {
   kicker: string;
   title: string;
   img: string;
-  imgAlt?: string;
-  imgFit?: "cover" | "contain";
-  year?: string;
-  status?: ProjectStatus;
+  imgAlt: string;
+  year: string;
   desc: string;
   tags: string[];
+  status?: ProjectStatus;
+  imgFit?: "cover" | "contain";
   href?: string;
   ctaLabel?: string;
   links?: ProjectCta[];
 }
 
-export interface ArchiveProject {
-  kicker: string;
-  title: string;
-  img: string;
-  imgAlt?: string;
-  imgFit?: "cover" | "contain";
-  year: string;
-  status?: ProjectStatus;
-  desc: string;
-  tags: string[];
-  href?: string;
-  ctaLabel?: string;
-  links?: ProjectCta[];
-}
+export type FeaturedProject = ProjectCardContent;
+export type EarlierProject = ProjectCardContent;
 
 export interface Role {
   dates: string;
