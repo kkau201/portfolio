@@ -1,7 +1,7 @@
 import type {
   AboutContent,
-  ArchiveProject,
   ContactContent,
+  EarlierProject,
   FeaturedProject,
   HeroContent,
   NavLink,
@@ -38,7 +38,7 @@ export const socialLinks: SocialLink[] = [
   },
   {
     label: "EMAIL",
-    href: "mailto:kaylak106@gmail.com",
+    href: "mailto:hello@kaylakautai.com",
   },
 ];
 
@@ -101,14 +101,15 @@ export const about: AboutContent = {
 
 export const featuredProjects: FeaturedProject[] = [
   {
-    kicker: "Mobile cross-platform",
-    title: "Pūioio",
-    img: "/img/puioio.jpg",
-    imgAlt: "Pūioio app preview - smartphone ML exercise repetition counter",
-    year: "2022",
-    desc: "A real-time smartphone-based exercise repetition counting system. Engineered utilising on-device sensor data processing, Pūioio empowers users to accurately track physical performance without reliance on external wearables.",
-    tags: ["Flutter", "Machine Learning", "Honours Research"],
-    href: "/projects/puioio",
+    kicker: "Native Android",
+    title: "Pīkau",
+    img: "/img/pikau.jpg",
+    imgAlt: "Pīkau app preview - Kotlin and Jetpack Compose tramping companion for Android",
+    year: "2026",
+    status: "wip",
+    desc: "An offline-first tramping companion for planning backcountry trips, weighing gear in grams, and managing packing lists without a signal. Built on a modular Gradle architecture with Room persistence, Navigation 3, and automated UI and logic tests.",
+    tags: ["Kotlin", "Jetpack Compose", "Room", "Hilt"],
+    href: "/projects/pikau",
   },
   {
     kicker: "Native Android",
@@ -122,59 +123,25 @@ export const featuredProjects: FeaturedProject[] = [
     href: "/projects/inkle",
   },
   {
-    kicker: "Native Android",
-    title: "Pīkau",
-    img: "/img/pikau.jpg",
-    imgAlt: "Pīkau app preview - Kotlin and Jetpack Compose tramping companion for Android",
-    year: "2026",
-    status: "wip",
-    desc: "An offline-first tramping companion for planning backcountry trips, weighing gear in grams, and managing packing lists without a signal. Built on a modular Gradle architecture with Room persistence, Navigation 3, and automated UI and logic tests.",
-    tags: ["Kotlin", "Jetpack Compose", "Room", "Hilt"],
-    href: "/projects/pikau",
-  },
-];
-
-export const archiveProjects: ArchiveProject[] = [
-  {
     kicker: "Mobile cross-platform",
     title: "Pūioio",
     img: "/img/puioio.jpg",
     imgAlt: "Pūioio app preview - smartphone ML exercise repetition counter",
     year: "2022",
-    desc: "With the ubiquity of mobile phones and the benefits of tracking physical activity, our final year research explored the feasibility of counting exercise repetitions in real-time, using only on-device inference, on flagship smartphones. As a result, we developed Pūioio, a cross-platform mobile application designed to track repetitions using our proposed pipeline for three standard exercises: Squats, Push-ups, and Pull-ups. Overall, Pūioio attained an accuracy of 98.8% in real-world testing and my partner and I won 1st in our category for the top 'AI & Machine Learning' project.",
+    desc: "A real-time smartphone-based exercise repetition counting system. Engineered utilising on-device sensor data processing, Pūioio empowers users to accurately track physical performance without reliance on external wearables.",
     tags: ["Flutter", "Machine Learning", "Honours Research"],
     href: "/projects/puioio",
   },
-  {
-    kicker: "Native Android",
-    title: "Pīkau",
-    img: "/img/pikau.jpg",
-    imgAlt: "Pīkau app preview - Kotlin and Jetpack Compose tramping companion for Android",
-    year: "2026",
-    status: "wip",
-    desc: "A modular Jetpack Compose app for planning tramping trips and managing gear. Home, Gear, Trips, and Me are in the app. Trip and gear detail and create flows are still to build. Packing, food, and notes already exist in Room.",
-    tags: ["Kotlin", "Jetpack Compose", "Room", "Hilt", "Navigation 3"],
-    href: "/projects/pikau",
-  },
-  {
-    kicker: "Native Android",
-    title: "inkle",
-    img: "/img/reading-app.png",
-    imgAlt: "inkle preview - a Jetpack Compose library shelf with the book in progress pulled forward",
-    year: "2024",
-    status: "wip",
-    desc: "A Jetpack Compose reading app. Search Google Books, keep a shelf of spines, log sittings against the book you are reading, and fill a yearly stamp card. Email and Google sign-in, offline sync, and account deletion are in.",
-    tags: ["Kotlin", "Jetpack Compose", "Hilt", "Firebase", "Retrofit"],
-    href: "/projects/inkle",
-  },
+];
+
+export const earlierProjects: EarlierProject[] = [
   {
     kicker: "Web application",
-    title: "The Missed | Web Application Curriculum Resource",
-    img: "/img/missed.jpg",
-    imgAlt:
-      "The Missed web app preview - digital curriculum resource with English to Māori translation",
+    title: "The Missed",
     year: "2017",
-    desc: "A web application created as a digital curriculum resource for Year 7-10 students. Includes one-click-translation from English to Māori. Awarded with the amazing opportunity to attend the 100th Anniversary of the Battle of Passchendaele in Belgium by the Ministry of Education.",
+    img: "/img/missed.jpg",
+    imgAlt: "The Missed web app preview - digital curriculum resource with English to Māori translation",
+    desc: "Web curriculum resource with English → Māori translation. Winner of the Ministry of Education Passchendaele competition.",
     tags: ["HTML", "CSS", "jQuery"],
     links: [
       {
@@ -189,15 +156,18 @@ export const archiveProjects: ArchiveProject[] = [
   },
   {
     kicker: "Design portfolio",
-    title: "Mauao Collective | NZQA Level 3 Design Portfolio",
-    img: "/img/mauao.jpg",
-    imgAlt:
-      "Mauao Collective design portfolio preview - NZQA Level 3 print, branding, and zine work",
+    title: "Mauao Collective",
     year: "2016",
-    desc: "A systematic body of work designed for an art collective consisting of a range of mediums, from logos and invitations to posters and a zine. My year-long portfolio was selected as top 12 nationally in NCEA Design Level 3, placing it in the NZQA Top Art Exhibition touring the country.",
+    img: "/img/mauao.jpg",
+    imgAlt: "Mauao Collective design portfolio preview - NZQA Level 3 print, branding, and zine work",
+    desc: "NZQA Level 3 design portfolio — top 12 nationally and shown in the NZQA Top Art Exhibition.",
     tags: ["Adobe Photoshop", "Adobe InDesign", "Photography", "Digital Design"],
-    href: "https://www.nzherald.co.nz/rotorua-daily-post/news/girls-high-student-to-feature-in-exhibition/WO2AKN4XY7PDLKDBU3JOS55XTQ/",
-    ctaLabel: "View article",
+    links: [
+      {
+        label: "View article",
+        href: "https://www.nzherald.co.nz/rotorua-daily-post/news/girls-high-student-to-feature-in-exhibition/WO2AKN4XY7PDLKDBU3JOS55XTQ/",
+      },
+    ],
   },
 ];
 
